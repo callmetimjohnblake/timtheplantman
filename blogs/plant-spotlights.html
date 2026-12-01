@@ -1,0 +1,14 @@
+---
+layout: default
+title: plant spotlights
+description: "Close looks at plants that thrive in Redlands and south Brisbane gardens."
+permalink: /blogs/plant-spotlights
+---
+<main>
+  <section class="masthead">
+    <h1>plant spotlights.</h1>
+    <p>{{ page.description }}</p>
+  </section>
+  {% assign list = site.posts | where: "blog", "plant-spotlights" %}
+  {% include post-grid.html posts=list %}
+</main>

@@ -1,0 +1,119 @@
+/* Tim the Plant Man: quiet editorial journal
+   VOICE   calm, warm, lowercase; lets the photos and writing do the talking
+   IDEA    a well-kept garden journal, not a shop
+   PICTURE tall photos in a loose four-column grid
+   COLOUR  warm white page, soft earth-brown type, one deep green for links
+   TYPE    DM Sans throughout, lowercase titles, tiny uppercase labels */
+:root{
+  --paper:#F6F3EE;
+  --ink:#4F473F;       /* titles */
+  --text:#5F574E;      /* body */
+  --soft:#8C8378;      /* labels, inactive tabs */
+  --line:#E3DDD3;
+  --leaf:#2F4A33;
+  --ph1:#DCD3C4;--ph2:#C9C1AE;--ph3:#B7B79E;--ph4:#E6DFD2;--ph5:#A9AE95;--ph6:#D4C6B0;
+  --sans:"DM Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--leaf)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4.5vw,56px)}
+
+/* header */
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:26px 0}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:13px}
+.top nav a{min-height:44px;display:inline-flex;align-items:center}
+.top nav.right{justify-content:flex-end}
+.logo{display:inline-flex;align-items:center;gap:10px;font-size:20px;letter-spacing:-.01em;color:var(--ink)}
+.logo img{width:auto;height:72px;display:block}
+
+/* title */
+.masthead{text-align:center;padding:clamp(64px,9vw,120px) 0 clamp(28px,4vw,44px)}
+.masthead h1{margin:0;font-weight:500;color:var(--ink);font-size:clamp(56px,8vw,96px);line-height:.95;letter-spacing:-.035em}
+.masthead p{margin:22px auto 0;max-width:460px;color:var(--soft);font-size:15px}
+
+/* tabs */
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 26px;padding:12px 0 clamp(48px,6vw,72px)}
+.tabs button{background:none;border:0;padding:8px 0;min-height:44px;font:inherit;font-size:15px;color:var(--soft);cursor:pointer;border-bottom:1.5px solid transparent}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.tabs button:focus-visible,.post:focus-visible,.btn:focus-visible,input:focus-visible{outline:2px solid var(--leaf);outline-offset:3px}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(56px,7vw,88px) clamp(18px,2.2vw,28px);align-items:start;padding-bottom:clamp(80px,10vw,128px)}
+.post{display:flex;flex-direction:column}
+.post .img{width:100%;margin-bottom:18px}
+.tall{aspect-ratio:4/5}.taller{aspect-ratio:3/4}.square{aspect-ratio:1/1}.wide{aspect-ratio:5/4}
+.post .kind{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:10px}
+.post h2{margin:0 0 10px;font-weight:400;font-size:17px;line-height:1.35;color:var(--ink);letter-spacing:-.005em}
+.post p{margin:0;font-size:13.5px;line-height:1.6;color:var(--text)}
+.post:hover h2{color:var(--leaf)}
+.post[hidden]{display:none}
+
+/* photo placeholders */
+.ph{display:flex;align-items:flex-end;padding:12px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(60,52,44,.55)}
+.c1{background:var(--ph1)}.c2{background:var(--ph2)}.c3{background:var(--ph3)}.c4{background:var(--ph4)}.c5{background:var(--ph5)}.c6{background:var(--ph6)}
+
+/* sign-up */
+.signup{border-top:1px solid var(--line);padding:clamp(64px,8vw,104px) 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px clamp(40px,8vw,120px);align-items:end}
+.signup h2{margin:0 0 12px;font-weight:500;font-size:clamp(32px,4vw,44px);line-height:1;letter-spacing:-.03em;color:var(--ink)}
+.signup p{margin:0;max-width:420px;font-size:15px}
+.signup form{display:flex;flex-direction:column;gap:10px}
+.signup label{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:10px;border-bottom:1px solid var(--ink);padding-bottom:6px}
+.row input{flex:1 1 200px;min-height:44px;border:0;background:transparent;font:inherit;font-size:16px;color:var(--ink)}
+.row input::placeholder{color:var(--soft)}
+.row input:focus{outline:none}
+.btn{min-height:44px;border:0;background:none;padding:0 4px;font:inherit;font-size:14px;color:var(--ink);cursor:pointer}
+.btn:hover{color:var(--leaf)}
+.note{font-size:13px;color:var(--soft);min-height:1.4em;margin:0}
+
+/* footer */
+.foot{border-top:1px solid var(--line);padding:32px 0 44px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;font-size:13px;color:var(--soft)}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.foot a{min-height:44px;display:inline-flex;align-items:center}
+
+/* single post */
+.article{max-width:680px;margin:0 auto;padding:clamp(56px,8vw,104px) 0 clamp(72px,9vw,120px)}
+.article .kind{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);text-align:center;margin:0 0 18px}
+.article h1{margin:0 auto 18px;max-width:640px;text-align:center;font-weight:500;font-size:clamp(36px,5vw,56px);line-height:1.02;letter-spacing:-.03em;color:var(--ink);text-wrap:balance}
+.article .meta{text-align:center;font-size:13px;color:var(--soft);margin:0 0 clamp(40px,5vw,56px)}
+.article .hero{aspect-ratio:3/2;margin:0 calc(-1 * clamp(0px,6vw,120px)) clamp(40px,5vw,56px)}
+.article h2{font-weight:500;font-size:24px;line-height:1.2;letter-spacing:-.02em;color:var(--ink);margin:48px 0 14px}
+.article p,.article li{font-size:17px;line-height:1.75}
+.article ul,.article ol{padding-left:1.2em}
+.back{display:inline-flex;min-height:44px;align-items:center;font-size:14px;margin-top:40px}
+
+@media (max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){
+  .top{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .top nav,.top nav.right{justify-content:center}
+  .top .logo{order:-1}
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .tabs{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;gap:22px}
+  .tabs button{flex:none}
+}
+
+/* lowercase titles, Maude-style; body copy keeps normal case */
+.post h2,.article h1{text-transform:lowercase}
+.article blockquote{margin:28px 0;padding:0 0 0 20px;border-left:1px solid var(--line);color:var(--soft)}
+.article a{color:var(--leaf);text-decoration:underline;text-underline-offset:3px}
+.article table{border-collapse:collapse;width:100%;font-size:15px}
+.article td,.article th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left}
+.faqs{margin-top:56px;border-top:1px solid var(--line);padding-top:8px}
+.faqs details{border-bottom:1px solid var(--line)}
+.faqs summary{cursor:pointer;min-height:44px;padding:14px 0;font-size:17px;color:var(--ink);list-style:none}
+.faqs summary::-webkit-details-marker{display:none}
+.faqs summary::after{content:"+";float:right;color:var(--soft)}
+.faqs details[open] summary::after{content:"–"}
+.faqs details p{margin:0 0 18px}
+.post-signup{margin-top:56px;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:16px}
+.post-signup a{color:var(--leaf)}
+.article img.hero{display:block;width:calc(100% + 2 * clamp(0px,6vw,120px));max-width:none;height:auto;object-fit:cover}
+.post img.img{display:block;width:100%;height:auto}
+.masthead .mark{display:block;width:clamp(120px,14vw,170px);height:auto;margin:0 auto clamp(20px,3vw,32px)}
+.foot .mark{width:34px;height:auto;vertical-align:middle;margin-right:10px}
+.article img.hero.portrait{aspect-ratio:4/5;width:100%;max-width:520px;margin:0 auto clamp(40px,5vw,56px)}
+.article img:not(.hero){display:block;width:100%;height:auto;margin:32px 0}
+.post img.img{object-fit:cover}

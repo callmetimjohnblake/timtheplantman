@@ -1,0 +1,17 @@
+{% assign shapes = "tall,taller,square,tall" | split: "," %}
+<section class="grid" aria-label="Posts">
+{% for post in include.posts %}
+  {% assign s = forloop.index0 | modulo: 4 %}{% assign c = forloop.index0 | modulo: 6 | plus: 1 %}
+  <a class="post" href="{{ post.url | relative_url }}" data-tag="{{ post.topic }}">
+    {% assign photo = site.static_files | where: "path", post.image | first %}
+    {% if photo %}
+    <img class="img {{ shapes[s] }}" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | escape }}" loading="lazy" style="object-fit:cover">
+    {% else %}
+    <div class="img ph {{ shapes[s] }} c{{ c }}">photo to come</div>
+    {% endif %}
+    <span class="kind">{{ post.topic_label }}</span>
+    <h2>{{ post.title }}</h2>
+    <p>{{ post.description | truncate: 130 }} →</p>
+  </a>
+{% endfor %}
+</section>

@@ -1,0 +1,50 @@
+---
+layout: default
+---
+<main class="article">
+  <p class="kind">{{ page.topic_label }}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="meta">by tim · {{ page.read_time }} min read</p>
+  {% assign photo = site.static_files | where: "path", page.image | first %}
+  {% assign hero = site.static_files | where: "path", page.hero | first %}
+  {% if hero %}
+  <img class="hero" src="{{ page.hero | relative_url }}" alt="{{ page.image_alt | escape }}">
+  {% elsif photo %}
+  <img class="hero portrait" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">
+  {% else %}
+  <div class="hero ph c{{ page.title.size | modulo: 6 | plus: 1 }}">photo: {{ page.image_alt }}</div>
+  {% endif %}
+  {{ content }}
+  {% if page.faqs and page.faqs.size > 0 %}
+  <section class="faqs" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Common questions</h2>
+    {% for f in page.faqs %}
+    <details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+    {% endfor %}
+  </section>
+  {% endif %}
+  <p class="post-signup">Want more like this? New posts, plant spotlights and Brissie gardening tips, straight to your inbox. <a href="{{ '/#signup' | relative_url }}">Sign me up →</a></p>
+  <a class="back" href="{{ '/' | relative_url }}">← back to the dirt</a>
+</main>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": {{ page.seo_title | default: page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "author": { "@type": "Person", "name": "Tim Blake" },
+      "publisher": { "@type": "Organization", "name": {{ site.title | jsonify }} },
+      "mainEntityOfPage": {{ page.url | absolute_url | jsonify }}
+    }{% if page.faqs and page.faqs.size > 0 %},
+    {
+      "@type": "FAQPage",
+      "mainEntity": [{% for f in page.faqs %}
+        { "@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}
+      ]
+    }{% endif %}
+  ]
+}
+</script>

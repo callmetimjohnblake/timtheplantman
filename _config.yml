@@ -1,0 +1,37 @@
+title: Tim the Plant Man
+tagline: Real plant advice for Redlands gardens
+description: Straight-up plant advice for Redlands and south Brisbane gardens, from a garden centre kid.
+url: "https://[YOUR DOMAIN]"   # e.g. https://timtheplantman.com.au
+baseurl: ""
+lang: en-AU
+timezone: Australia/Brisbane
+
+# Socials and email: fill these in
+instagram: https://www.instagram.com/timtheplantman/
+facebook: "https://www.facebook.com/[YOUR FACEBOOK PAGE]"
+youtube: "https://www.youtube.com/[YOUR YOUTUBE CHANNEL]"
+email: "[YOUR EMAIL]"
+
+# Klaviyo sign-up: use Tim the Plant Man's own Klaviyo account
+klaviyo_public_key: "[KLAVIYO PUBLIC KEY]"
+klaviyo_list_id: "[KLAVIYO LIST ID]"
+
+# Filter tabs on the home page, in order
+topics:
+  - { key: garden-jobs, label: garden jobs }
+  - { key: fruit-veg, label: fruit & veg }
+  - { key: natives, label: natives & water-wise }
+  - { key: hedges-flowers, label: hedges & flowers }
+  - { key: spotlights, label: plant spotlights }
+  - { key: lawn-soil, label: lawn & soil }
+
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+feed:
+  path: feed.xml
+exclude:
+  - README.md

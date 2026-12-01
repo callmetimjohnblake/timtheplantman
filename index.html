@@ -1,0 +1,52 @@
+---
+layout: default
+---
+<main>
+  <section class="masthead">
+    <h1>the<br>dirt.</h1>
+    <p>{{ site.description }}</p>
+  </section>
+  <div class="tabs" role="group" aria-label="Filter posts">
+    <button type="button" data-filter="all" aria-pressed="true">all</button>
+    {% for t in site.topics %}<button type="button" data-filter="{{ t.key }}" aria-pressed="false">{{ t.label }}</button>{% endfor %}
+  </div>
+  {% include post-grid.html posts=site.posts %}
+  <section id="signup" class="signup" aria-labelledby="signup-heading">
+    <div>
+      <h2 id="signup-heading">get the dirt.</h2>
+      <p>New posts, plant spotlights and the best gardening tips for Brissie gardens, straight to your inbox. No spam, promise.</p>
+    </div>
+    <form id="signup-form" novalidate>
+      <label for="email">your email</label>
+      <div class="row"><input id="email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required><button class="btn" type="submit">keep me posted →</button></div>
+      <p class="note" id="form-note" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<script>
+{
+  const buttons=document.querySelectorAll('.tabs button');
+  const posts=document.querySelectorAll('.post');
+  const show=f=>{
+    buttons.forEach(x=>x.setAttribute('aria-pressed',x.dataset.filter===f?'true':'false'));
+    posts.forEach(p=>{p.hidden=!(f==='all'||p.dataset.tag===f)});
+  };
+  buttons.forEach(b=>b.addEventListener('click',()=>{show(b.dataset.filter);history.replaceState(null,'',b.dataset.filter==='all'?location.pathname:'#'+b.dataset.filter)}));
+  const h=location.hash.slice(1); if(h && document.querySelector('.tabs [data-filter="'+h+'"]')) show(h);
+
+  const KEY={{ site.klaviyo_public_key | jsonify }}, LIST={{ site.klaviyo_list_id | jsonify }};
+  const form=document.getElementById('signup-form'), note=document.getElementById('form-note');
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const email=document.getElementById('email').value.trim();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){note.textContent="That email doesn't look quite right.";return;}
+    if(KEY.startsWith('[')){note.textContent="Sign-up isn't connected yet.";return;}
+    note.textContent='Signing you up…';
+    fetch('https://a.klaviyo.com/client/subscriptions/?company_id='+encodeURIComponent(KEY),{method:'POST',
+      headers:{'content-type':'application/vnd.api+json','revision':'2024-10-15'},
+      body:JSON.stringify({data:{type:'subscription',attributes:{custom_source:'Website sign-up',profile:{data:{type:'profile',attributes:{email}}}},relationships:{list:{data:{type:'list',id:LIST}}}}})})
+    .then(r=>{if(r.ok){form.reset();note.textContent="You're on the list. Cheers!"}else{note.textContent='Something went wrong. Give it another go?'}})
+    .catch(()=>{note.textContent='Something went wrong. Give it another go?'});
+  });
+}
+</script>

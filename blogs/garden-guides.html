@@ -1,0 +1,14 @@
+---
+layout: default
+title: garden guides
+description: "Seasonal jobs, how-to guides and growing advice for Redlands and south Brisbane gardens."
+permalink: /blogs/garden-guides
+---
+<main>
+  <section class="masthead">
+    <h1>garden guides.</h1>
+    <p>{{ page.description }}</p>
+  </section>
+  {% assign list = site.posts | where: "blog", "garden-guides" %}
+  {% include post-grid.html posts=list %}
+</main>
