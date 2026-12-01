@@ -9,7 +9,7 @@ topic: spotlights
 topic_label: plant spotlights
 image: /assets/images/blogs/plant-spotlights/hydrangea-runaway-bride/featured.jpg
 hero: /assets/images/blogs/plant-spotlights/hydrangea-runaway-bride/hero.jpg
-image_alt: Hydrangea Runaway Bride with white lacecap flowers cascading from a hanging basket
+image_alt: Hydrangea Runaway Bride white lacecap flowers with pink centres in a mulched garden bed
 read_time: 4
 faqs:
 - q: Can you grow hydrangeas in Brisbane?
