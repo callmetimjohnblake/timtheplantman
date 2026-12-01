@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'What to Do in the Garden in January: Redlands and Brisbane Guide'
 seo_title: What to Do in the Garden in January \| Brisbane Guide
 description: 'January garden jobs for Redlands and Brisbane: summer watering, mulching, lawn care, pest watch and what to plant in the heat and humidity.'

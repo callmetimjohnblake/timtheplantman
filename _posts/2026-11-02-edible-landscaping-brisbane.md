@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'Edible Landscaping: How to Mix Food Plants into Your Redlands Garden'
 seo_title: Edible Landscaping Ideas for Redlands & Brisbane Gardens
 description: Mix fruit trees, edible hedges, climbers and colourful veggies into your garden design. Edible landscaping ideas for Brisbane and the Redlands.

@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 10 Tough, Drought-Tolerant Plants for Redlands and Brisbane Gardens
 seo_title: 10 Drought-Tolerant Plants for Brisbane & Redlands
 description: Tough plants that survive dry spells and Brisbane’s humid summers. Our top 10 drought-tolerant plants for low-maintenance Redlands gardens.

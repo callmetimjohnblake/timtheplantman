@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'How to Compost at Home: A Beginner’s Guide for Brisbane Gardens'
 seo_title: 'How to Compost at Home: Beginner’s Guide for Brisbane'
 description: 'An easy guide to composting at home in Brisbane and the Redlands: bins, worm farms, bokashi, the right greens-to-browns mix, and fixing smelly compost.'

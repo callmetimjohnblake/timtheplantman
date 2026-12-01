@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: How to Start a Veggie Patch from Scratch in Brisbane
 seo_title: How to Start a Veggie Patch from Scratch in Brisbane
 description: 'A step-by-step guide to starting a veggie garden in Brisbane and the Redlands: raised beds, soil mix, what to plant each season and pests.'

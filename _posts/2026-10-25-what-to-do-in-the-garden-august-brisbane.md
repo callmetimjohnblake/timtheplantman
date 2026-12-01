@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'What to Do in the Garden in August: Redlands and Brisbane Guide'
 seo_title: What to Do in the Garden in August \| Brisbane Guide
 description: 'August garden jobs for Redlands and Brisbane: feeding for spring, citrus care, spring veggies, lawn prep and planting hedges as the soil warms.'

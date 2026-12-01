@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: How to Grow Tomatoes in Brisbane and the Redlands
 seo_title: 'How to Grow Tomatoes in Brisbane: Timing, Tips & Pests'
 description: When to plant tomatoes in Brisbane, the best varieties for our humidity, plus staking, feeding and how to beat fruit fly in Redlands gardens.

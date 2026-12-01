@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'What to Do in the Garden in October: Redlands and Brisbane Guide'
 seo_title: What to Do in the Garden in October \| Brisbane Guide
 description: 'October garden jobs for Redlands and Brisbane: mulching before summer, fruit fly control, storm prep and what veggies and flowers to plant now.'

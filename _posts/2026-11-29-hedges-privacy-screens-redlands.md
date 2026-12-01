@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: How to Plant a Hedge or Privacy Screen in the Redlands
 seo_title: How to Plant a Hedge or Privacy Screen in the Redlands
 description: The best hedge and privacy screen plants for Redlands and south Brisbane gardens, plus spacing, soil prep and pruning tips from your local plant bloke.

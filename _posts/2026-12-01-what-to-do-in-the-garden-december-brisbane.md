@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'What to Do in the Garden in December: Redlands and Brisbane Guide'
 seo_title: What to Do in the Garden in December \| Brisbane Guide
 description: 'December garden jobs for Redlands and Brisbane: summer watering, hedge trimming before Christmas, holiday garden prep and what to plant now.'

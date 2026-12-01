@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'What to Do in the Garden in May: Redlands and Brisbane Guide'
 seo_title: What to Do in the Garden in May \| Brisbane Guide
 description: 'May garden jobs for Redlands and Brisbane: late-autumn planting, winter veggies and flowers, watering in the dry season and lawn care tips.'

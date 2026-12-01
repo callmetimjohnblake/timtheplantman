@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'What to Do in the Garden in June: Redlands and Brisbane Guide'
 seo_title: What to Do in the Garden in June \| Brisbane Guide
 description: 'June garden jobs for Redlands and Brisbane: winter watering, fixing drainage, planting fruit trees and roses, winter veggies and lawn care.'

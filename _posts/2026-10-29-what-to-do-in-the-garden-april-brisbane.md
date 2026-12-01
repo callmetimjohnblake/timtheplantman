@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'What to Do in the Garden in April: Redlands and Brisbane Guide'
 seo_title: What to Do in the Garden in April \| Brisbane Guide
 description: 'April garden jobs for Redlands and Brisbane: the best month for planting hedges and shrubs, plus winter veggies, strawberries and flowers.'

@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'What to Do in the Garden in July: Redlands and Brisbane Guide'
 seo_title: What to Do in the Garden in July \| Brisbane Guide
 description: 'July garden jobs for Redlands and Brisbane: pruning roses and fruit trees, controlling bindii, citrus gall wasp and what to plant in winter.'

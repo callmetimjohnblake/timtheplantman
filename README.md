@@ -33,6 +33,10 @@ To add a photo inside a post, put this line where you want it in the Markdown:
 
 Keep each file under about 300 KB: export as JPG at around 80% quality. File names must be lowercase with hyphens, no spaces.
 
+## Publishing a post
+
+Posts with `published: false` near the top are hidden from the site. Once a post's `featured.jpg` is in its photo folder, delete that line (or ask Claude) and it goes live.
+
 ## Settings
 
 Socials, email, Klaviyo keys and the filter tabs are in `_config.yml`.

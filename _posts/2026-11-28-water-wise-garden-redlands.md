@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: How to Set Up a Water-Wise Garden in the Redlands
 seo_title: How to Set Up a Water-Wise Garden in the Redlands
 description: Save water and time with a water-wise garden. The best plants, soil prep, mulch and watering tips for Redlands and south Brisbane gardens.

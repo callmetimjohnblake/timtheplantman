@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'What to Do in the Garden in November: Redlands and Brisbane Guide'
 seo_title: What to Do in the Garden in November \| Brisbane Guide
 description: 'November garden jobs for Redlands and Brisbane: storm prep, hedge trimming, fruit fly control and what to plant as summer heat arrives.'

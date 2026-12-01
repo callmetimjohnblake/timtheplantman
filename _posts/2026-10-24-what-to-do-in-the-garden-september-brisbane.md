@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'What to Do in the Garden in September: Redlands and Brisbane Guide'
 seo_title: What to Do in the Garden in September \| Brisbane Guide
 description: 'September garden jobs for Redlands and Brisbane: spring feeding, lawn care, planting hedges and summer veggies, pruning natives and pest watch.'

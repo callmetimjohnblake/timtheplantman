@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: 'Growing Food in Pots: A Small-Space Guide for Brisbane'
 seo_title: 'Growing Food in Pots: Small-Space Guide for Brisbane'
 description: Grow fruit, veggies and herbs in pots on a balcony or courtyard in Brisbane. The best edibles for pots, potting mix, watering and feeding tips.
