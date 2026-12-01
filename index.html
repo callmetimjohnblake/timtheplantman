@@ -8,7 +8,7 @@ layout: default
   </section>
   <div class="tabs" role="group" aria-label="Filter posts">
     <button type="button" data-filter="all" aria-pressed="true">all</button>
-    {% for t in site.topics %}<button type="button" data-filter="{{ t.key }}" aria-pressed="false">{{ t.label }}</button>{% endfor %}
+    {% for t in site.topics %}{% assign in_topic = site.posts | where: "topic", t.key %}{% if in_topic.size > 0 %}<button type="button" data-filter="{{ t.key }}" aria-pressed="false">{{ t.label }}</button>{% endif %}{% endfor %}
   </div>
   {% include post-grid.html posts=site.posts %}
   <section id="signup" class="signup" aria-labelledby="signup-heading">
