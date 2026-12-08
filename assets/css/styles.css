@@ -117,3 +117,9 @@ a:hover{color:var(--leaf)}
 .article img.hero.portrait{aspect-ratio:4/5;width:100%;max-width:520px;margin:0 auto clamp(40px,5vw,56px)}
 .article img:not(.hero){display:block;width:100%;height:auto;margin:32px 0}
 .post img.img{object-fit:cover}
+
+/* summary box: highlights a post's at-a-glance summary */
+.article .summary{background:#ECE6DC;border-radius:6px;padding:clamp(22px,3vw,32px) clamp(22px,3.5vw,36px);margin:36px 0 44px}
+.article .summary h2{margin:0 0 12px;font-size:20px}
+.article .summary ol,.article .summary ul{margin:0}
+.article .summary li{font-size:16px;line-height:1.65;margin:4px 0}

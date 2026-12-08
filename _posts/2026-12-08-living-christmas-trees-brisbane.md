@@ -30,6 +30,8 @@ A living Christmas tree is a great idea. There’s no dead tree on the footpath 
 
 So here’s my list, ranked on how good they look at Christmas and how well they cope up here afterwards.
 
+<div class="summary" markdown="1">
+
 ## My top 5 at a glance
 
 1.  **Picea ‘Christmas Star’:** The classic Christmas tree look. Needs some summer care.
@@ -37,6 +39,8 @@ So here’s my list, ranked on how good they look at Christmas and how well they
 3.  **NZ Christmas bush:** Red flowers right on time for Christmas.
 4.  **Star jasmine on a cone frame:** A scented, flowering living Christmas tree.
 5.  **Nordmann fir:** Europe’s favourite. Best treated as a tree for this Christmas.
+
+</div>
 
 ## 1. Picea ‘Christmas Star’
 
