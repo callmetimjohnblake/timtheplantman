@@ -78,4 +78,4 @@ It holds its cone shape on its own, so it needs very little pruning. If a branch
 
 ## More living Christmas trees
 
-For the full rundown on living Christmas trees and Christmas bushes, read my [guide to living Christmas trees for Brisbane](/blogs/garden-guides/living-christmas-trees-brisbane).
+Looking for other options? Check out my [top 5 living Christmas trees for Brisbane](/blogs/garden-guides/living-christmas-trees-brisbane).
