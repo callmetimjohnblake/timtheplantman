@@ -28,6 +28,8 @@ If you picture a Christmas tree, you’re probably picturing something like this
 
 It does come from cold country, so it needs a bit of looking after through our summer. Here’s how I’d do it.
 
+<div class="summary" markdown="1">
+
 ## At a glance
 
 - **Botanical name:** Picea glauca ‘Christmas Star’ PBR (white spruce)
@@ -37,6 +39,8 @@ It does come from cold country, so it needs a bit of looking after through our s
 - **Water:** Keep the potting mix moist. Never let it dry out
 - **Best in:** A pot
 - **Bigger option:** Picea ‘Super Star’, same look and same care
+
+</div>
 
 ## Why I like it as a Christmas tree
 

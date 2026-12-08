@@ -18,6 +18,22 @@ A static Jekyll site hosted free on GitHub Pages. No server, no database.
 3. Write the post below the second `---` in Markdown (`## Heading`, `**bold**`, `- list`).
 4. Commit it. GitHub rebuilds the site in a minute or two.
 
+## Summary box
+
+To put a section in the soft beige summary box (used for "At a glance" in plant spotlights and "My top 5 at a glance" in list posts), wrap it like this:
+
+```
+<div class="summary" markdown="1">
+
+## At a glance
+
+- **Position:** ...
+
+</div>
+```
+
+Keep the blank lines inside the box, or the Markdown won't format.
+
 ## Photos
 
 Every post has its own folder: `assets/images/blogs/<blog>/<post-slug>/`. Drop photos in and they appear automatically. Until then the site shows a neutral placeholder.

@@ -38,6 +38,8 @@ The catch for us in the Redlands is that kangaroo paws come from Western Austral
 
 These are taller kangaroo paws, reaching up to about 1.5 metres when they’re in flower.
 
+<div class="summary" markdown="1">
+
 ## At a glance
 
 - **Position:** Full sun, the more the better
@@ -46,6 +48,8 @@ These are taller kangaroo paws, reaching up to about 1.5 metres when they’re i
 - **Soil:** Very free-draining
 - **Wildlife:** Honeyeaters and other nectar-feeding birds
 - **Great for:** Feature plants, native gardens, big pots on a sunny patio
+
+</div>
 
 ## Growing kangaroo paws in our humidity
 

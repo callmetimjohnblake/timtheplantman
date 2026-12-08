@@ -30,6 +30,8 @@ If there’s one grevillea that’s earned its spot in Queensland gardens, it’
 
 Why has it stuck around so long? Its big, toffee-red flower spikes are dripping with nectar for most of the year. In our warm climate there’s barely a month it isn’t flowering, so it’s a constant feed for the birds.
 
+<div class="summary" markdown="1">
+
 ## At a glance
 
 - **Size:** About 1 to 1.5 metres tall and 1.5 to 2 metres wide
@@ -38,6 +40,8 @@ Why has it stuck around so long? Its big, toffee-red flower spikes are dripping 
 - **Soil:** Well-drained, and it doesn’t like phosphorus
 - **Great for:** Bird gardens, informal low hedges, softening driveways and fence lines, native gardens
 - **Wildlife:** Honeyeaters, lorikeets, wattlebirds, native bees
+
+</div>
 
 ## Why we rate it for Redlands gardens
 

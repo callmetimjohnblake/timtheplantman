@@ -27,6 +27,8 @@ Most people think of hydrangeas as a cool-climate plant, the sort of thing that 
 
 What makes it special is how it flowers. Most hydrangeas only flower at the tips of their stems. ‘Runaway Bride’ flowers along the full length of every stem, so you get a waterfall of white lacecap blooms.
 
+<div class="summary" markdown="1">
+
 ## At a glance
 
 - **Position:** Morning sun with afternoon shade. Protect it from harsh western sun in a Brisbane summer.
@@ -36,6 +38,8 @@ What makes it special is how it flowers. Most hydrangeas only flower at the tips
 - **Size:** Up to 2 to 3 metres if trained upward, or it spills and trails if left to sprawl
 - **Soil:** Rich, moist and well-drained
 - **Great for:** Hanging baskets, retaining walls, trellises, raised beds, shady spots
+
+</div>
 
 ## Why grow it in the Redlands?
 

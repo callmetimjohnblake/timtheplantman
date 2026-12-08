@@ -30,6 +30,8 @@ Just when most of the garden is going quiet for the cooler months, sasanquas fir
 
 For us in the Redlands, sasanquas tick a lot of boxes. They cope with our heat and humidity much better than their big-flowered cousins, the japonica camellias. They take more sun, and they clip into a seriously good-looking hedge. If you want privacy that also puts on a show, this is the one.
 
+<div class="summary" markdown="1">
+
 ## At a glance
 
 - **Position:** Full sun to part shade. They take more sun than other camellias.
@@ -38,6 +40,8 @@ For us in the Redlands, sasanquas tick a lot of boxes. They cope with our heat a
 - **Size:** Varies by variety. Most hedging types are 2 to 3 metres, and dwarf types are under 1 metre.
 - **Soil:** Slightly acidic, well-drained and rich in organic matter
 - **Great for:** Hedges, screens, espaliers, feature plants, big pots
+
+</div>
 
 ## Why they’re a winner in the Redlands
 
