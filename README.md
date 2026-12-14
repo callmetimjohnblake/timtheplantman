@@ -55,7 +55,7 @@ Posts with `published: false` near the top are hidden from the site. Once a post
 
 ## Settings
 
-Socials, email, Klaviyo keys and the filter tabs are in `_config.yml`.
+Socials, email, Klaviyo keys, the Google Analytics ID and the filter tabs are in `_config.yml`.
 
 ## Moving to Shopify later
 
