@@ -9,7 +9,7 @@ topic: spotlights
 topic_label: plant spotlights
 image: /assets/images/blogs/plant-spotlights/hydrangea-magical-revolution/featured.jpg
 hero: /assets/images/blogs/plant-spotlights/hydrangea-magical-revolution/hero.jpg
-image_alt: Hydrangea Magical Revolution with pink mophead flowers and a lime-green flower bud
+image_alt: Hydrangea Magical Revolution with two pink mophead flowers and dark green leaves
 read_time: 4
 faqs:
 - q: Can you grow Hydrangea ‘Magical Revolution’ in Brisbane?
